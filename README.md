@@ -58,7 +58,7 @@ python exp4_defense_multiseed.py --device cpu --samples 40 --seed 42
 python show_results.py --workdir .
 ```
 
-若需要跳过训练，可从随作业提交的`CW Attack攻击提交包.zip`中取出`results/*.pt`权重文件，放入本仓库的`results/`目录。
+若需要跳过训练，可从随作业提交的压缩包中取出`results/*.pt`权重文件，放入本仓库的`results/`目录。
 
 ## 实现要点
 
