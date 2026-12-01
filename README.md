@@ -4,8 +4,7 @@
 
 本仓库是《新技术安全》课程报告中C&W攻击部分的配套代码与实验证据。实现依据Carlini与Wagner发表于IEEE S&P 2017的论文《Towards Evaluating the Robustness of Neural Networks》，在MNIST与CIFAR-10上实现L0、L2、L∞三种定向攻击，并完成目标函数消融、置信度扫描、基线攻击对比、对抗训练防御和多种子稳定性实验。
 
-完整实验权重见随课程作业提交的`CW Attack攻击提交包.zip`。本仓库只放代码、文本结果和图表，不放Word报告、姓名学号、模型权重与数据集。
-
+完整实验权重见随课程作业提交的压缩包；
 ## 目录结构
 
 ```text
