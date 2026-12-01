@@ -1,0 +1,8 @@
+{
+  "dataset": "cifar10",
+  "seed": 42,
+  "epochs": 8,
+  "test_acc": 0.7531999945640564,
+  "train_size": 50000,
+  "test_size": 10000
+}

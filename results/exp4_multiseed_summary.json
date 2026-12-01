@@ -1,0 +1,29 @@
+{
+  "per_seed": [
+    {
+      "success": 36,
+      "total": 40,
+      "success_rate": 0.8999999761581421,
+      "l2_mean": 3.0080761909484863,
+      "seed": 42
+    },
+    {
+      "success": 30,
+      "total": 40,
+      "success_rate": 0.75,
+      "l2_mean": 4.191530227661133,
+      "seed": 43
+    },
+    {
+      "success": 37,
+      "total": 40,
+      "success_rate": 0.925000011920929,
+      "l2_mean": 3.225458860397339,
+      "seed": 44
+    }
+  ],
+  "success_rate_mean": 0.8583333293596903,
+  "success_rate_std": 0.09464847138042704,
+  "l2_mean_mean": 3.475021759668986,
+  "l2_mean_std": 0.6299619788308793
+}

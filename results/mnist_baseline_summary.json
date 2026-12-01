@@ -1,0 +1,8 @@
+{
+  "dataset": "mnist",
+  "seed": 42,
+  "epochs": 6,
+  "test_acc": 0.9918000102043152,
+  "train_size": 60000,
+  "test_size": 10000
+}

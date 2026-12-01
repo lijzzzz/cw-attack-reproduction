@@ -1,0 +1,16 @@
+{
+  "clean_model": {
+    "success": 36,
+    "total": 40,
+    "success_rate": 0.8999999761581421,
+    "l2_mean": 3.0080761909484863
+  },
+  "adv_trained_model": {
+    "success": 34,
+    "total": 40,
+    "success_rate": 0.8500000238418579,
+    "l2_mean": 3.5303502082824707
+  },
+  "adv_train_eps": 0.03,
+  "adv_train_steps": 7
+}

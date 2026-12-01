@@ -1,0 +1,23 @@
+{
+  "num_eval": 200,
+  "num_success": 167,
+  "success_rate": 0.835,
+  "l2_mean": 4.002220684896686,
+  "l2_std": 3.0930934659896465,
+  "l2_min": 1.0811872482299805,
+  "l2_max": 10.90858268737793,
+  "matrix_success": 80,
+  "matrix_total": 90,
+  "config": {
+    "max_iter": 600,
+    "binary_search_steps": 5,
+    "batch": 10,
+    "seed": 42,
+    "samples": 200,
+    "kappa": 0.0,
+    "objective": "f6",
+    "norm": "L2"
+  },
+  "elapsed_sec": 884.8,
+  "baseline_accuracy": 0.9918000102043152
+}

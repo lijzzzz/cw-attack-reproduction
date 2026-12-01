@@ -1,0 +1,30 @@
+{
+  "norms": {
+    "L0": {
+      "success": 39,
+      "total": 40,
+      "success_rate": 0.975,
+      "distance_mean": 265.71794871794873,
+      "distance_std": 225.75766568764422,
+      "distance_median": 160.0
+    },
+    "L2": {
+      "success": 29,
+      "total": 40,
+      "success_rate": 0.725,
+      "distance_mean": 3.9780084881289253,
+      "distance_std": 3.3228126059551153,
+      "distance_median": 2.805202007293701
+    },
+    "Linf": {
+      "success": 30,
+      "total": 40,
+      "success_rate": 0.75,
+      "distance_mean": 0.34954251646995543,
+      "distance_std": 0.10183970493908635,
+      "distance_median": 0.37254905700683594
+    }
+  },
+  "samples": 40,
+  "elapsed_sec": 217.6
+}
